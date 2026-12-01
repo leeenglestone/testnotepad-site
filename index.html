@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover and run tests across frameworks, review failures and track results with Test Notepad, a local Windows test workbench.">
+  <title>Test Notepad | A test workbench for Windows</title>
+  <link rel="icon" href="test-notepad.png" type="image/png">
+  <link rel="stylesheet" href="styles.css?v=app-theme-1">
+<script src="site-theme.js?v=1"></script>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand">
+        <img src="test-notepad.png" alt="" width="44" height="44">
+        Test Notepad
+      </div>
+      <label class="site-theme" hidden>Theme <select aria-label="Colour theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="intro-title">
+        <div>
+          <h1 id="intro-title">A test workbench for Windows</h1>
+          <p>Discover and run tests across frameworks from one local workbench. Review failures, compare runs and see which requirements passed.</p>
+          <a class="button" href="#screenshots">Explore the screenshots</a>
+          <p class="release">Product preview for Windows 10 and 11 (x64).</p>
+        </div>
+        <figure>
+          <a href="overview-light.webp" data-theme-image>
+            <picture><source media="(prefers-color-scheme: dark)" srcset="overview-dark.webp"><img src="overview-light.webp" width="1536" height="1024" alt="Test Notepad project overview" data-dark-src></picture>
+          </a>
+          <figcaption>The Commerce App demo, showing test categories, outcomes and recent runs.</figcaption>
+        </figure>
+      </section>
+      <section class="screenshots" id="screenshots" aria-labelledby="screenshots-title">
+        <h2 id="screenshots-title">App screenshots</h2>
+        <div class="gallery">
+          <figure>
+            <a href="journeys-light.webp" data-theme-image>
+              <picture><source media="(prefers-color-scheme: dark)" srcset="journeys-dark.webp"><img src="journeys-light.webp" width="1585" height="992" loading="lazy" alt="Test Notepad journey workspace" data-dark-src></picture>
+            </a>
+            <figcaption>Choose and preview a test journey before running it.</figcaption>
+          </figure>
+          <figure>
+            <a href="results-light.webp" data-theme-image>
+              <picture><source media="(prefers-color-scheme: dark)" srcset="results-dark.webp"><img src="results-light.webp" width="1585" height="992" loading="lazy" alt="Test Notepad test results" data-dark-src></picture>
+            </a>
+            <figcaption>Inspect failures, stack traces and evidence such as screenshots supplied by the runner.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="details" aria-labelledby="workflow-title">
+        <h2 id="workflow-title">From test run to requirement coverage</h2>
+        <p>Open a project and discover its existing tests. Test Notepad supports .NET test projects, Vitest, Jest, pytest and Playwright Test.</p>
+        <p>Review each step of a recorded user journey, compare performance timings across runs and share linked outcomes with Spec Notepad’s coverage view.</p>
+        <p class="release">Projects and run history stay on your PC. Running tests requires the project’s runner and dependencies.</p>
+      </section>
+    </main>
+    <footer><a href="https://devnotepads.com/">Explore DevNotepads</a></footer>
+  </div>
+</body>
+</html>
